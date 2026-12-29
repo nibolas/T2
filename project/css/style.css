@@ -33,7 +33,7 @@ main .character .image {
 .content .character-name{
     color: #FFFFFF;
     font-size: 48px;
-    font-weight: 400px;
+    font-weight: 400;
     margin-bottom: 20px;
     font-family: "Khand";
 }
@@ -42,7 +42,7 @@ main .character .image {
     color: #ffffff;
     line-height: 24px;
     font-family: "Zilla Slab";
-    font-weight: 200px;
+    font-weight: 300;
     font-size: 18px;
 }
 
